@@ -3,8 +3,10 @@ Welcome to the 21CSR208---kec wiki!
 Started with the linux commands and the Operating sysytems and its working in the devops.
 
 Linux commands: 
+
    Basic commands:
      pwd, cd, ls
+
    Directory/File Commands:
      mkdir, rmdir, touch, rm, cp, mv
      
