@@ -14,10 +14,13 @@ Linux commands:
 
 ![linux commands implementation](https://github.com/SriRam-3/21CSR208---kec/assets/119404447/483e588d-cc18-4931-8b56-1bbabdb6390f)
 
+SDLC:
 
-Devops:
+Software development life cycle has certain process which are followed and there are models to proceed with the SDLC.
+
+Models like Waterfall,Spiral,Agile,Devops,etc.,
 
 What is devops?
-
+    automation process of the 
 
 ![download](https://github.com/SriRam-3/21CSR208---kec/assets/119404447/dd7a5b0f-6a50-4aff-9071-0c2501fe5f16)
