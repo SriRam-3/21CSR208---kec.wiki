@@ -11,4 +11,5 @@ Linux commands:
      mkdir, rmdir, touch, rm, cp, mv
      
 
-![git version](https://github.com/SriRam-3/21CSR208---kec/assets/119404447/c79cce98-c63a-4d6c-a9e4-0e3e72d2d64f)
+
+![linux commands implementation](https://github.com/SriRam-3/21CSR208---kec/assets/119404447/483e588d-cc18-4931-8b56-1bbabdb6390f)
