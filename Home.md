@@ -21,6 +21,29 @@ Software development life cycle has certain process which are followed and there
 Models like Waterfall,Spiral,Agile,Devops,etc.,
 
 What is devops?
-    automation process of the 
+
+It is where different tools are used to reduce the overall time of the production by automating different process through CI/CD. 
 
 ![download](https://github.com/SriRam-3/21CSR208---kec/assets/119404447/dd7a5b0f-6a50-4aff-9071-0c2501fe5f16)
+
+Devops follow certain procedure as follows:
+
+Source Code Management(Version Control)
+
+CI - Continious Integration 
+
+Build Stage
+
+Automated Testing
+
+Continious Deployment/Delivery
+
+Configuration Management
+
+Monitoring and Loging
+
+Release Management
+
+Feedback loop
+
+
